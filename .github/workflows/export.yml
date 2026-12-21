@@ -29,10 +29,20 @@ jobs:
       - name: Export schedules
         run: python export_missing_regions.py --out data
 
+      # Independent scraper, running next to the old export until their outputs match.
+      # Writes only history/ (result table, version log, status); data/ is still the old export's.
+      - name: Install independent scraper dependencies
+        run: pip install "requests>=2.32" "pillow>=11" "tzdata>=2024.1"
+
+      - name: Collect schedules (independent scraper)
+        continue-on-error: true
+        run: python -m outages --history history
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
           git add data
+          if [ -d history ]; then git add history; fi
           git diff --cached --quiet || git commit -m "Update schedules $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
