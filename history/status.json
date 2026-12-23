@@ -1,26 +1,24 @@
 {
  "kirovohrad": {
   "source": "Telegram SvitloKropyvnytskyiMisto",
-  "last_success_at": "2026-12-22T23:26:39+02:00",
+  "last_success_at": "2026-12-23T04:17:10+02:00",
   "days": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "unknown_groups": {}
  },
  "mykolaiv": {
   "source": "off.energy.mk.ua API",
-  "last_success_at": "2026-12-22T23:26:39+02:00",
+  "last_success_at": "2026-12-23T04:17:10+02:00",
   "days": [
-   "2026-12-22",
    "2026-12-23"
   ],
   "unknown_groups": {}
  },
  "volyn": {
   "source": "inneti API (PNG)",
-  "last_success_at": "2026-12-22T23:26:39+02:00",
+  "last_success_at": "2026-12-23T04:17:10+02:00",
   "days": [
-   "2026-12-22",
    "2026-12-23"
   ],
   "unknown_groups": {}
