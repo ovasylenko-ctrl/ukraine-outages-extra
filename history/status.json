@@ -1,7 +1,7 @@
 {
  "kirovohrad": {
   "source": "Telegram SvitloKropyvnytskyiMisto",
-  "last_success_at": "2026-12-25T00:50:30+02:00",
+  "last_success_at": "2026-12-25T05:03:33+02:00",
   "days": [
    "2026-12-25"
   ],
@@ -9,7 +9,7 @@
  },
  "mykolaiv": {
   "source": "off.energy.mk.ua API",
-  "last_success_at": "2026-12-25T00:50:30+02:00",
+  "last_success_at": "2026-12-25T05:03:33+02:00",
   "days": [
    "2026-12-25"
   ],
@@ -17,7 +17,7 @@
  },
  "volyn": {
   "source": "inneti API (PNG)",
-  "last_success_at": "2026-12-25T00:50:30+02:00",
+  "last_success_at": "2026-12-25T05:03:33+02:00",
   "days": [
    "2026-12-25"
   ],
